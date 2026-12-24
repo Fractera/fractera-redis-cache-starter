@@ -59,6 +59,12 @@ A popular channel mentions your video and forty thousand views come in one eveni
 
 The plan of the node has five kinds of memory, and four of them work. The fifth is visible and switched off, so that apps and the core know where counters will live, and so that nobody finds out after the installation.
 
+## Claude Code lives inside: finish it for yourself
+
+Here the starter is only the foundation. The Claude Code agent is already in the folder and knows what the node expects, so you may have the engine built for you before we do it.
+
+Tell it what you want in its Telegram bot, in plain words. It works only in the folder of this service and shows a preview, and you accept or refuse. A Claude subscription is needed, programming skills are not.
+
 ## What is inside
 
 - Folder, passport, contract: built. The core installs and shows the service.
