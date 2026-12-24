@@ -1,7 +1,7 @@
-# Redis cache for AI apps: the place is ready, the engine is next
+# Redis cache starter, in development: the place is ready, the engine is next
 
 <p align="center">
-  <a href="https://fractera.ai/en/ai-workspace-architect"><img src="public/images/readme/redis-cache-for-ai-apps.jpg" alt="Fractera | Redis cache for AI apps: the place is ready, the engine is next" width="880"></a>
+  <a href="https://fractera.ai/en/starters/cache"><img src="public/images/readme/cache-starter.jpg" alt="Fractera | Redis cache starter, in development: the place is ready, the engine is next" width="880"></a>
 </p>
 
 **An honest one: this service is a foundation, not a cache yet.** It holds the place for a fast store in a [Fractera](https://github.com/Fractera/web4-node-starter-kit) node. Redis itself is not connected.
@@ -37,23 +37,25 @@
 
 **One link installs it: the link to your fork of Fractera.** Paste it into Claude on your computer and the install window opens by itself. Fractera brings this repository along.
 
-[Get it free](#get-it-free) · [What it does](#what-it-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
+[Get it free](#get-it-free) · [What it does](#what-the-redis-cache-starter-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
 
 <p align="center">
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
-## What it does
+## What the Redis cache starter does
 
 - **What it is for.** Likes, views, reactions and queues are many small writes. A fast store would take them into memory and hand the totals to the database in batches.
 - **What is there today.** The folder, the passport, the contract with the node, the page and a line in the registry.
 - **What is not there.** Redis, the doors, the transfer of totals.
 
+For example: a popular channel mentions your video and forty thousand views come in one evening. The finished service should count them in memory and tell the database a few hundred times.
+
 ## How it works
 
 The service is installed switched off, so it takes no memory. When the engine is built, the truth will still live in the [database](https://github.com/Fractera/fractera-data-starter), and the fast store will only help it.
 
-More about it: [Self-hosted AI agent architecture](https://fractera.ai/en/ai-workspace-architect).
+The same starter told at length, with a call you can copy: [Redis cache starter](https://fractera.ai/en/starters/cache). The idea behind it: [Self-hosted AI agent architecture](https://fractera.ai/en/ai-workspace-architect).
 
 ## Where it ends
 
