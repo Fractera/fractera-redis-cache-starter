@@ -37,19 +37,65 @@
 
 **One link installs it: the link to your fork of Fractera.** Paste it into Claude on your computer and the install window opens by itself. Fractera brings this repository along.
 
-[Get it free](#get-it-free) · [What it does](#what-the-redis-cache-starter-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
+[Get it free](#get-it-free) · [What it solves](#what-the-redis-cache-starter-solves) · [What is new](#what-is-new) · [Input and output](#input-and-output) · [Comparison](#compared-with-upstash-redis-and-valkey) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
 
 <p align="center">
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
-## What the Redis cache starter does
+## What the Redis cache starter solves
+
+Likes and views arrive in thousands, and each one is a separate small write for the database. A fast store should count them in memory and report totals. This is the place for such a store. The engine is not built yet.
+
+A popular channel mentions your video and forty thousand views come in one evening. The finished service should count them in memory and tell the database a few hundred times.
+
+## What is new
+
+- **A helper of the database.** Totals go over in batches; orders never pass through here.
+- **One engine for all apps,** divided by their keys.
+- **Asleep by default.** It should wake on a call and take nothing in between.
+
+## Why every Fractera server has it
+
+The plan of the node has five kinds of memory, and four of them work. The fifth is visible and switched off, so that apps and the core know where counters will live, and so that nobody finds out after the installation.
+
+## What is inside
+
+- Folder, passport, contract: built. The core installs and shows the service.
+- Switch: built. Off by default, with the reason named.
+- Page of the service: built. Tells what it is for.
+- Engine: not built. Redis or a compatible one.
+- Doors for counters and queues: not built. Add, read, take from a queue.
+- Transfer of totals: not built. Batches into the database.
+
+## Input and output
+
+| Request | Today | In the plan |
+|---|---|---|
+| add to a counter | nothing answers | the new value at once, the total later in the database |
+| read a counter | nothing answers | the value from memory |
+| put into a queue, take from it | nothing answers | one task to one worker |
+
+## What you get
 
 - **What it is for.** Likes, views, reactions and queues are many small writes. A fast store would take them into memory and hand the totals to the database in batches.
 - **What is there today.** The folder, the passport, the contract with the node, the page and a line in the registry.
 - **What is not there.** Redis, the doors, the transfer of totals.
 
-For example: a popular channel mentions your video and forty thousand views come in one evening. The finished service should count them in memory and tell the database a few hundred times.
+## Compared with Upstash, Redis and Valkey
+
+|  | This starter | Upstash | Your own Redis or Valkey |
+|---|---|---|---|
+| Works today | no | yes | yes |
+| Where it stands | your computer | their cloud | your computer |
+| Price | none | free up to 500,000 commands a month, then $0.20 for 100,000 | none |
+| Border between apps | planned, by key | a database for each | you set it up |
+| Transfer into the database | planned | you write it | you write it |
+| Licence | MIT for our part | a paid service | Redis: one of three licences, Valkey: BSD |
+
+The facts about the others are from their own pages, 24 December 2026.
+
+You need counters today: Upstash in the cloud, or Valkey on your own machine. A small site needs neither.
 
 ## How it works
 
