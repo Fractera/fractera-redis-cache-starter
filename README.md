@@ -43,9 +43,7 @@
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
-<img align="left" width="150" height="164" src="public/images/readme/part.webp" alt="Fractera | What the Redis cache starter solves">
-
-## What the Redis cache starter solves
+## <img align="left" width="150" height="164" src="public/images/readme/part.webp" alt="Fractera | What the Redis cache starter solves">What the Redis cache starter solves
 
 Likes and views arrive in thousands, and each one is a separate small write for the database. A fast store should count them in memory and report totals. This is the place for such a store. The engine is not built yet.
 
@@ -59,17 +57,13 @@ A popular channel mentions your video and forty thousand views come in one eveni
 - **One engine for all apps,** divided by their keys.
 - **Asleep by default.** It should wake on a call and take nothing in between.
 
-<img align="left" width="150" height="164" src="public/images/readme/ai-agent-orchestrator.webp" alt="Fractera | Why every Fractera server has it">
-
-## Why every Fractera server has it
+## <img align="left" width="150" height="164" src="public/images/readme/ai-agent-orchestrator.webp" alt="Fractera | Why every Fractera server has it">Why every Fractera server has it
 
 The plan of the node has five kinds of memory, and four of them work. The fifth is visible and switched off, so that apps and the core know where counters will live, and so that nobody finds out after the installation.
 
 <br clear="left">
 
-<img align="left" width="150" height="164" src="public/images/readme/claude-code-agents.webp" alt="Fractera | A Claude Code agent lives inside: finish it for yourself">
-
-## A Claude Code agent lives inside: finish it for yourself
+## <img align="left" width="150" height="164" src="public/images/readme/claude-code-agents.webp" alt="Fractera | A Claude Code agent lives inside: finish it for yourself">A Claude Code agent lives inside: finish it for yourself
 
 Here the starter is only the foundation. The Claude Code agent is already in the folder and knows what the node expects, so you may have the engine built for you before we do it.
 
@@ -115,9 +109,7 @@ The facts about the others are from their own pages, 24 December 2026.
 
 You need counters today: Upstash in the cloud, or Valkey on your own machine. A small site needs neither.
 
-<img align="left" width="150" height="164" src="public/images/readme/launch-hour.webp" alt="Fractera | How it works">
-
-## How it works
+## <img align="left" width="150" height="164" src="public/images/readme/launch-hour.webp" alt="Fractera | How it works">How it works
 
 The service is installed switched off, so it takes no memory. When the engine is built, the truth will still live in the [database](https://github.com/Fractera/fractera-data-starter), and the fast store will only help it.
 
@@ -130,17 +122,13 @@ The same starter told at length, with a call you can copy: [Redis cache starter]
 - It does nothing for your apps today. Do not plan on it yet.
 - Redis is not built for Windows, so this service is meant for macOS and Linux.
 
-<img align="left" width="150" height="164" src="public/images/readme/microservices-for-ai-agents.webp" alt="Fractera | How a native element differs from a custom one">
-
-## How a native element differs from a custom one
+## <img align="left" width="150" height="164" src="public/images/readme/microservices-for-ai-agents.webp" alt="Fractera | How a native element differs from a custom one">How a native element differs from a custom one
 
 A native service does one job for all the apps of the node. A [custom app](https://github.com/Fractera/fractera-custom-item-starter) is a product for people, with its site, projects and a Mini App in Telegram. This repository is a native one: you do not open it as a separate product, your apps call it. Both kinds have their own code, address and Claude Code agent. The comparison side by side is in the [native template](https://github.com/Fractera/fractera-native-item-starter#how-a-native-element-differs-from-a-custom-one).
 
 <br clear="left">
 
-<img align="left" width="150" height="164" src="public/images/readme/launch-fork.webp" alt="Fractera | Get it free">
-
-## Get it free
+## <img align="left" width="150" height="164" src="public/images/readme/launch-fork.webp" alt="Fractera | Get it free">Get it free
 
 You install Fractera, not this repository alone. Nine steps take you from Claude on your computer to your own Mini App in Telegram.
 
@@ -175,9 +163,7 @@ Without Claude for the computer: install Claude Code CLI ([code.claude.com/docs/
 
 See a live node: **[fractera.ai](https://fractera.ai/en)**. The site itself runs on one.
 
-<img align="left" width="150" height="164" src="public/images/readme/launch-hero.webp" alt="Fractera | What a new node starts with">
-
-## What a new node starts with
+## <img align="left" width="150" height="164" src="public/images/readme/launch-hero.webp" alt="Fractera | What a new node starts with">What a new node starts with
 
 The first start brings the core, your Personal HQ and eleven native services. Each has its own repository, and each can be taken, read and changed.
 
